@@ -1,0 +1,16 @@
+.git
+.github
+.gitignore
+.env
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.coverage
+htmlcov
+coverage.xml
+tests/
+*.md
+Makefile
+.dockerignore
+.venv/
